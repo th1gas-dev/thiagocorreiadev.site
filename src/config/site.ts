@@ -9,7 +9,7 @@ export const site = {
   city: "Vitória da Conquista · BA",
 
   /** Número com DDI e DDD, só dígitos. Ex.: "5577999999999" */
-  whatsapp: "",
+  whatsapp: "5577999316559",
   /** Usuário do Instagram, sem @. Ex.: "thiagocorreia.dev" */
   instagram: "",
   /** E-mail de contato. */

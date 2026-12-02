@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { site } from "@/config/site";
 import ThemeToggle from "./ThemeToggle";
-import { Close, Menu } from "./icons";
+import { Close, LogoMark, Menu } from "./icons";
 
 const links = [
   { href: "#servicos", label: "Serviços" },
@@ -15,9 +15,7 @@ export function Logo() {
   const [name, tld] = site.brand.split(".");
   return (
     <a href="#topo" className="logo">
-      <span className="logo__mark" aria-hidden>
-        T
-      </span>
+      <LogoMark className="logo__mark" />
       <span>
         {name}
         <span className="logo__dot">.</span>

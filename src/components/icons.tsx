@@ -113,3 +113,19 @@ export const Quote = ({ size = 34 }: { size?: number }) => (
     <path d="M4 18v-5.5C4 8.4 6.2 6 10 5.5V8c-2 .5-3 1.9-3 4h3v6H4Zm10 0v-5.5c0-4.1 2.2-6.5 6-7V8c-2 .5-3 1.9-3 4h3v6h-6Z" />
   </svg>
 );
+
+/** Símbolo da marca: anel laranja, "T" e bolinha verde de online. */
+export const LogoMark = ({ size = 36, className }: { size?: number; className?: string }) => (
+  <svg className={className} width={size} height={size} viewBox="0 0 48 48" aria-hidden>
+    <circle cx="24" cy="24" r="19.5" fill="none" stroke="var(--accent)" strokeWidth="4.5" />
+    <path
+      d="M16.5 17h15M24 17v11.5a4.5 4.5 0 0 0 4.5 4.5"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="4.2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <circle cx="38.5" cy="38.5" r="5.6" fill="#22C55E" stroke="var(--bg)" strokeWidth="3" />
+  </svg>
+);

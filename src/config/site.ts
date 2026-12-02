@@ -17,7 +17,7 @@ export const site = {
   /** CNPJ do MEI, exibido no rodapé. */
   cnpj: "",
   /** Foto da página de links, dentro de /public. Ex.: "/thiago.jpg" */
-  photo: "",
+  photo: "/thiago.jpg",
 };
 
 export function waLink(text: string) {
